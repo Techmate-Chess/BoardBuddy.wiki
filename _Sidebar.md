@@ -1,1 +1,2 @@
-[Vision Statement}(https://github.com/Techmate-Chess/BoardBuddy/wiki/Vision-Statement)
+[Vision Statement](Vision-Statement)
+[Project Goals](Project-Goals)
